@@ -1,5 +1,5 @@
 * Home
-* Product
+* Products
 * Documents
 * Develop Guide
 * FAQ
