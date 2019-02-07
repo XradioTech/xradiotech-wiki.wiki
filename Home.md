@@ -1,1 +1,1 @@
-Welcome to the xradiotech-wiki wiki!
+Welcome to the xradiotech wiki!
