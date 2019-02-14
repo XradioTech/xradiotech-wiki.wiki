@@ -21,3 +21,6 @@
 
 # 核心竞争力
 ![](./image/core_competitiveness.png)  
+
+# 市场领域
+![](./image/market.png) 
