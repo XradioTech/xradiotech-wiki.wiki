@@ -32,4 +32,4 @@
 邮箱: service@xradiotech.com  
 地址: 深圳市南山区蛇口南海大道1069号l联合大厦13楼  
 
-<a href="https://j.map.baidu.com/90vTO" ><img src="./image/LIANHEDASHA.png">
+<a href="https://j.map.baidu.com/90vTO" ><img src="https://github.com/XradioTech/xradiotech-wiki/wiki/image/LIANHEDASHA.png">
