@@ -26,3 +26,6 @@
 
 # 市场领域
 ![](./image/market.png) 
+
+# 联系我们
+mail: service@xradiotech.com
