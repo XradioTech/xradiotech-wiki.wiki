@@ -2,7 +2,7 @@
 
  中文 | EN
 
-主页 | 产品 | 文档 | 下载 | 开发者 | FAQ
+主页 | [产品](./Home) | [文档](./Documents) | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ)
 
 # 芯之联科技
 

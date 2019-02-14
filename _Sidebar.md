@@ -1,7 +1,7 @@
 [Home](./Home)  
-Products(./Products)  
-Documents  
-Download  
-Develop Guide  
-FAQ  
+[Products](./Products)  
+[Documents](./Documents)  
+[Download](./Download)  
+[Developer](./Developer)  
+[FAQ](./FAQ)  
 
