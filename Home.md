@@ -16,5 +16,8 @@
 * 2018.01 - 发布第一颗高性能32位应用微处理器XR32F4
 * 2018.05 - 发布第一颗物联网WiFi控制芯片XR809
 
-# 主要产品 
+# 主要产品
 ![](./image/MAINPRODUCTS.png)
+
+# 核心竞争力
+![](./image/core_competitiveness.png)  
