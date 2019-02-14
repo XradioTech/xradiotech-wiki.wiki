@@ -30,6 +30,10 @@
 # 联系我们
 电话: 86-0755-33018031  
 邮箱: service@xradiotech.com  
-地址: 深圳市南山区蛇口南海大道1069号l联合大厦13楼  
+地址: 深圳市南山区蛇口南海大道1069号联合大厦13楼  
 
-<a href="https://j.map.baidu.com/90vTO" target="_blank"><img src="./image/LIANHEDASHA.png"></a>
+<html>
+    <body>
+        <a href="https://j.map.baidu.com/90vTO" target="_parent"><img src="./image/LIANHEDASHA.png"></a>
+    </body>
+</html>
