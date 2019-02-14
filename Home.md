@@ -1,6 +1,6 @@
 ![](./image/XRADIOTECHLOGO.png)
 
-中文 | EN
+ 中文 | EN
 
 # 芯之联科技
 
@@ -15,4 +15,6 @@
 * 2017.12 - 发布第一颗WiFi/BT二合一射频芯片XR829
 * 2018.01 - 发布第一颗高性能32位应用微处理器XR32F4
 * 2018.05 - 发布第一颗物联网WiFi控制芯片XR809
- 
+
+# 主要产品 
+![](./image/MAINPRODUCTS.png)
