@@ -49,7 +49,7 @@ XR832是一个高集成度高性能32位应用MCU，集成ARM Cortex-M4F内核�
 * 本地语音模块
 ![](./image/XR32-ASRMD.png)
 * 语音打断唤醒
-![](./image/XR32-AEC.png)
+![](./image/XR32-1MAEC.png)
 
 * 指纹算法应用
 
