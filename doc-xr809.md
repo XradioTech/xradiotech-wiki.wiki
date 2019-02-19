@@ -11,10 +11,12 @@ XR809是一个全集成单芯片2.4GHz WLAN 微处理器，其内部集成ARM Co
 
 ## 亮点
 * 集成高性能MCU内核，并配备384KB SRAM和16Mbit Flash
-* 集成硬件加解密音频，保障数据传输与存储的安全
+* 集成硬件加解密引擎，保障数据传输与存储的安全
 * 外围BOM精简让产品设计更简单
 * 领先的低功耗水平使得应用电池周期更持久
-  
+* 支持FreeRTOS/AliOS-Things/RT-Thread多种操作系统
+* 支持多云在线
+
 ## 特性
 * 平台
   * ARM Cortex-M4F内核，最高160MHz运行频率
@@ -22,7 +24,7 @@ XR809是一个全集成单芯片2.4GHz WLAN 微处理器，其内部集成ARM Co
   * 集成4通道DMA
   * 支持低功耗RTC模式
   * 集成2Kbit efuse
-  * 5mm x 5mm 40pin QFN封装
+  * 6mm x 6mm 52pin QFN封装
 * 加解密引擎
   * 支持AES ECB/CBC/CTR，128/192/256位秘钥
   * 支持DES/3DES
@@ -43,8 +45,6 @@ XR809是一个全集成单芯片2.4GHz WLAN 微处理器，其内部集成ARM Co
   * 内置DC-DC和LDO供内部电路使用
   * 支持低电检测
   * 支持系统关机/休眠状态唤醒
-* 封装
-  * 6mm x 6mm 52 pin QFN
 * 其他
   * 工作温度-40\~85℃， 存储温度-40\~135℃
   * ESD HBM ±4000V，CDM ±800V
@@ -56,3 +56,4 @@ XR809是一个全集成单芯片2.4GHz WLAN 微处理器，其内部集成ARM Co
 * 串口WiFi应用
 * BLE，ZigBee网关
 * 物联网智能灯，开关等
+

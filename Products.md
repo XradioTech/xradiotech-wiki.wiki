@@ -33,7 +33,7 @@
 
 <br>
 
-|&emsp;&emsp;&emsp;&emsp;&emsp;|XR809|XR871ET|XR871GT|XR32F4292|
+|&emsp;&emsp;&emsp;&emsp;&emsp;|XR809|XR871ET|XR871GT|XR32F429C2|
 |:---|:---|:---|:---|:---|
 |CPU| Cortex-M4F| Cortex-M4F| Cortex-M4F| Cortex-M4F|
 |CPU频率| 160MHz| 192MHz| 192MHz| 192MHz|
