@@ -18,7 +18,7 @@
 |![](./image/XR871GT.png)|XR819GT是一颗高集成度低功耗WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，得益于其低功耗特性，XR871GT能够被应用于**低功耗网络连接应用**<br>**典型应用**: 电池低功耗IPC<br>[了解更多](./doc-xr871GT)|
 |![](./image/XR871ET.png)|XR871ET是一颗高集成度低功耗WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，接口丰富，具有如UART/SPI/I2C/PWM/ADC/SDIO等基础接口，还具有如PCM/CSI/DMIC等音频图像接口，使其广泛应用于**智能语音识别，音乐播放，语音播报**等领域<br>**典型应用**: 智能语音机器人，音乐播放器<br>[了解更多](./doc-xr871ET)|
 ||**应用MCU**|
-|![](./image/XR32.png)|XR32F4是一颗32位高性能低功耗应用型MCU，其内部集成Cortex-M4F内核，主频高达192MHz，并集成832KB SRAM和16Mbit Flash，主要应用于指纹算法，语音识别算法领域<br>**典型应用**: 指纹模块，语音模块<br>[了解更多](./doc-xr32F429C2)|
+|![](./image/XR32.png)|XR32F4是一颗32位高性能低功耗应用型MCU，其内部集成Cortex-M4F内核，主频高达192MHz，并集成832KB SRAM和16Mbit Flash，主要应用于指纹算法，语音识别算法领域<br>**典型应用**: 指纹模块，语音模块<br>[了解更多](./doc-xr32f4)|
 
 ## 简要规格
 

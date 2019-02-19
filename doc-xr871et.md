@@ -55,5 +55,4 @@ XR871GT是一个全集成单芯片2.4GHz WLAN 微处理器，其内部集成ARM 
 ## 应用
 * 智能儿童机器人
 * 智能WiFi音箱
-
 ![](./image/XR871ET-AIAUDIO.png)

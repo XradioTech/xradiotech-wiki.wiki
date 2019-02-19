@@ -60,6 +60,6 @@ XR871GT是一个全集成单芯片2.4GHz WLAN 微处理器，其内部集成ARM 
 
 ## 应用
 * 电池类低功耗IPC
+![](./image/XR871GT-LPIPC.png)
 * 电池类低功耗传感器
 * 低功耗网关
-![](./image/XR871GT-LPIPC.png)
