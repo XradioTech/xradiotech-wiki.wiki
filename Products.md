@@ -22,7 +22,7 @@
 
 ## 简要规格
 
-||XR819/XR819EC|XR829|
+|&emsp;&emsp;&emsp;&emsp;&emsp;|XR819/XR819EC|XR829|
 |:---|:---|:---|
 |WLAN| 802.11b/g/n| 802.11b/g/n|
 |BT| -| BT2.1 EDR，BLE4.0/4.1/4.2|
@@ -33,7 +33,7 @@
 
 <br>
 
-||XR809|XR871ET|XR871GT|XR32F4292|
+|&emsp;&emsp;&emsp;&emsp;&emsp;|XR809|XR871ET|XR871GT|XR32F4292|
 |:---|:---|:---|:---|:---|
 |CPU| Cortex-M4F| Cortex-M4F| Cortex-M4F| Cortex-M4F|
 |CPU频率| 160MHz| 192MHz| 192MHz| 192MHz|
