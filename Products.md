@@ -13,11 +13,11 @@
 |![](./image/XR819.png)|XR819是一颗全集成2.4GHz无线收发芯片，它兼容IEEE 802.11b/g/n标准，采用SDIO2.0接口通信，其主要应用于移动设备无线连接应用<br>[了解更多](./doc-xr819)|
 |![](./image/XR819EC.png)|XR819EC是一颗全集成2.4GHz无线收发芯片，它兼容IEEE 802.11b/g/n标准，采用SDIO2.0接口通信，其软件专门为**RTOS系统**设计，可以支持到μCOS，RT-Thread等多种平台<br>[了解更多](./doc-xr819EC)|
 |![](./image/XR829.png)|XR829是一颗全集成单芯片WiFi/BT二合一射频芯片，其支持2.4GHz IEEE 802.11b/g/n无线标准，并支持Bluetooth 2.1/4.0/4.1标准，主要应用于近距离无线连接应用，如平板，运动DV等<br>[了解更多](./doc-xr829)|
-||**无线MCU**|
+||<br><br>**无线MCU**|
 |![](./image/XR809.png)|XR809是一颗高集成度单芯片WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，因而能够方便的通过UART/SPI接口与其他微控制器实现网络连接功能<br>**典型应用**: 串口WiFi模组<br>[了解更多](./doc-xr809)|
 |![](./image/XR871GT.png)|XR819GT是一颗高集成度低功耗WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，得益于其低功耗特性，XR871GT能够被应用于**低功耗网络连接应用**<br>**典型应用**: 电池低功耗IPC<br>[了解更多](./doc-xr871GT)|
 |![](./image/XR871ET.png)|XR871ET是一颗高集成度低功耗WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，接口丰富，具有如UART/SPI/I2C/PWM/ADC/SDIO等基础接口，还具有如PCM/CSI/DMIC等音频图像接口，使其广泛应用于**智能语音识别，音乐播放，语音播报**等领域<br>**典型应用**: 智能语音机器人，音乐播放器<br>[了解更多](./doc-xr871ET)|
-||**应用MCU**|
+||<br><br>**应用MCU**|
 |![](./image/XR32.png)|XR32F4是一颗32位高性能低功耗应用型MCU，其内部集成Cortex-M4F内核，主频高达192MHz，并集成832KB SRAM和16Mbit Flash，主要应用于指纹算法，语音识别算法领域<br>**典型应用**: 指纹模块，语音模块<br>[了解更多](./doc-xr32f4)|
 
 ## 简要规格
