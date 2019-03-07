@@ -2,31 +2,61 @@
 
  中文 | EN
 
-[主页](./Home) | [产品](./Products) | [文档](./Documents) | 下载 | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
+[主页](./Home) | [产品](./Products) | 下载 | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
 # XR809
-芯片资料
-- - -
-[XR809_Product_Brief_V1.0.pdf](./pdf/XR809_Product_Brief_V1.0.pdf)<br> [XR809_Datasheet_V1.0.pdf](./pdf/XR809_Datasheet_V1.0.pdf)<br>[XR809_PIN_Multiplexing.pdf](./pdf/XR809_PIN_Multiplexing.pdf)<br>
-- - -
-证书/报告
-- - -
-[XR809_ROHS.pdf](./pdf/XR809_ROHS.pdf)
+* 芯片资料  
+[XR809_Product_Brief_V1.0.pdf](./pdf/XR809_Product_Brief_V1.0.pdf)  
+[XR809_Datasheet_V1.0.pdf](./pdf/XR809_Datasheet_V1.0.pdf)  
+[XR809_PIN_Multiplexing.pdf](./pdf/XR809_PIN_Multiplexing.pdf)  
+
+* 证书/报告  
+[XR809_阿里IoT技术认证证书.pdf](./pdf/XR809_阿里IoT技术认证证书.pdf)  
+[XR809_ROHS2.0_20181206.pdf](./pdf/XR809_ROHS2.0_20181206.pdf)
+
+* SDK  
+官方SDK: [https://github.com/XradioTech/XR809SDK](https://github.com/XradioTech/XR809SDK)  
+AliOS-Things: [https://github.com/alibaba/AliOS-Things](https://github.com/alibaba/AliOS-Things)
 
 # XR871
+* 芯片资料  
 [XR871_Product_Brief_V1.0.pdf](./pdf/XR871_Product_Brief_V1.0.pdf)  
 [XR871_Datasheet_V1.21.pdf](./pdf/XR871_Datasheet_V1.21.pdf)  
 [XR871_User_Manual_V1.0.pdf](./pdf/XR871_User_Manual_V1.0.pdf)  
 [XR871_PIN_Multiplexing.pdf](./pdf/XR871_PIN_Multiplexing.pdf)  
 
+* 证书/报告  
+[XR871_阿里IoT技术认证证书](./pdf/XR871_阿里IoT技术认证证书.pdf)  
+[XR871GT-ROHS2.0-EN-20180523.pdf](./pdf/XR871GT-ROHS2.0-EN-20180523.pdf)  
+[XR871GT-ROHS2.0-CN-20180523.pdf](./pdf/XR871GT-ROHS2.0-CN-20180523.pdf) 
+
+* 参考设计
+  
+* SDK  
+官方SDK: [https://github.com/XradioTech/XR871SDK](https://github.com/XradioTech/XR871SDK)  
+AliOS-Things: [https://github.com/alibaba/AliOS-Things](https://github.com/alibaba/AliOS-Things)
+
 # XR819
+* 芯片资料  
+[XR819_Product_Brief.pdf](./pdf/XR819_Product_Brief.pdf)  
+[XR819_Datasheet_V1.7.pdf](./pdf/XR819_Datasheet_V1.7.pdf)  
+
+* 证书/报告  
+[XR819 WiFi联盟证书](./pdf/XR819_Certificate_WFA61880.pdf) 
 
 # XR829
+* 芯片资料  
+[XR829_Product_Brief.pdf](./pdf/XR829_Product_Brief.pdf)  
+[XR819_Datasheet_V1.7.pdf](./pdf/XR819_Datasheet_V1.7.pdf)  
 
-# 证书
+* 证书/报告  
+[XR829 WiFi联盟证书](./pdf/XR829_Certificate_WFA76414.pdf)  
+[XR829 BQB证书](./pdf/XR829_Controller_Bluetooth_QDL_Certificate.pdf)  
 
-# User Guide
+
+
+# 开发指南
 
 # Tools
 
