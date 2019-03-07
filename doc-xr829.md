@@ -11,6 +11,7 @@
 * [特性](#特性)
 * [框图](#框图)
 * [应用](#应用)
+* [资料下载](#资料下载)
 ---
 ## 概述
 XR829是一个全集成单芯片解决方案，其支持2.4G IEEE 802.11b/g/n标准，并支持蓝牙2.1/4.0/4.1协议标准，主要应用于短距离无线连接应用，如平板，电视等。
@@ -58,3 +59,11 @@ XR829是一个全集成单芯片解决方案，其支持2.4G IEEE 802.11b/g/n标
 * 智能电视及电视盒
 * 物联网连接
 * 运动DV
+  
+## 资料下载
+* 芯片资料  
+[XR829_Product_Brief.pdf](./doc/XR829/XR829_Product_Brief.pdf)   
+
+* 证书/报告  
+[XR829 WiFi联盟证书](./doc/XR829/XR829_Certificate_WFA76414.pdf)  
+[XR829 BQB证书](./doc/XR829/XR829_Controller_Bluetooth_QDL_Certificate.pdf)  

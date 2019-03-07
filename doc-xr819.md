@@ -11,6 +11,7 @@
 * [特性](#特性)
 * [框图](#框图)
 * [应用](#应用)
+* [资料下载](#资料下载)
 ---
 ## 概述
 XR819是一个全集成单芯片2.4GHz WLAN SoC，支持IEEE 802.11b/g/n，主要应用于如PDA，移动多媒体播放器等应用。
@@ -51,3 +52,11 @@ XR819是一个全集成单芯片2.4GHz WLAN SoC，支持IEEE 802.11b/g/n，主�
 * 便携式游戏机
 * 智能电视及电视盒
 * 物联网连接
+
+## 资料下载
+* 芯片资料  
+[XR819_Product_Brief.pdf](./doc/XR819/XR819_Product_Brief.pdf)  
+[XR819_Datasheet_V1.7.pdf](./doc/XR819/XR819_Datasheet_V1.7.pdf)  
+
+* 证书/报告  
+[XR819 WiFi联盟证书](./doc/XR819/XR819_Certificate_WFA61880.pdf) 
