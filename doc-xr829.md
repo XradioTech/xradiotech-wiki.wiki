@@ -2,7 +2,7 @@
 
  中文 | EN
 
-[主页](./Home) | [产品](./Products) | [文档](./Documents) | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
+[主页](./Home) | [产品](./Products) | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
 # XR829<br>- 802.11b/g/n 2.4G WLAN<br>- Bluetooth2.1/4.1
