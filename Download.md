@@ -11,7 +11,7 @@
 * 无线MCU  
   [XR809下载](#XR809)&emsp;&emsp;[XR871下载](#XR871)
 * 其他  
-  [工具下载](#Tools)
+  [工具下载](#Tools)&emsp;&emsp;&emsp;[开发指南](#开发指南)&emsp;&emsp;&emsp;[支持列表](#支持列表)
 
 # XR809
 * 芯片资料  
@@ -62,6 +62,35 @@
 [XR829 BQB证书](./doc/XR829/XR829_Controller_Bluetooth_QDL_Certificate.pdf)  
 
 # 开发指南
-
+* XR871/XR809/XR32系列通用文档  
+[XR871_Quick_Start_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_Quick_Start_Guide-CN.pdf)  
+[XR871_OS_API-EN.chm](./doc/XR871/sdkdoc/XR871_OS_API-EN.chm)  
+[XR871_phoenixMC_User_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_phoenixMC_User_Guide-CN.pdf)  
+[XR871_phoenixMC_u_User_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_phoenixMC_u_User_Guide-CN.pdf)  
+[XR871_Peripheral_Driver_API-EN.chm](./doc/XR871/sdkdoc/XR871_Peripheral_Driver_API-EN.chm)  
+[XR871_Demo_Board_User_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_Demo_Board_User_Guide-CN.pdf)  
+[XR871_WiFi_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_WiFi_Developer_Guide-CN.pdf)  
+[XR871_Memory_Layout_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_Memory_Layout_Developer_Guide-CN.pdf)  
+[XR871_Image_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_Image_Developer_Guide-CN.pdf)  
+[XR871_Flash_Layout_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_Flash_Layout_Guide-CN.pdf)  
+[XR871_Flash_Support_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_Flash_Support_Developer_Guide-CN.pdf)  
+[XR871_PM_User_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_PM_User_Guide-CN.pdf)  
+[XR871_Test_Power_Guide_CN_V0.3.pdf](./doc/XR871/sdkdoc/XR871_Test_Power_Guide_CN_V0.3.pdf)  
+[XR871_Power_Consumption_Measurement_Manual-CN_Ver1.0.pdf](./doc/XR871/sdkdoc/XR871_Power_Consumption_Measurement_Manual-CN_Ver1.0.pdf)  
+[XR871_RFTest_Tools_User_Guide-CN_Ver1.1.pdf](./doc/XR871/sdkdoc/XR871_RFTest_Tools_User_Guide-CN_Ver1.1.pdf)  
+[XR871_FDCM_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_FDCM_Developer_Guide-CN.pdf)  
+[XR871_OTA_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_OTA_Developer_Guide-CN.pdf)  
+[XR871_AT_Command_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_AT_Command_Developer_Guide-CN.pdf)  
+[XR871_HTTPC_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_HTTPC_Developer_Guide-CN.pdf)  
+[XR871_MBEDTLS_Developer_Guide-CN.pdf](./doc/XR871/sdkdoc/XR871_MBEDTLS_Developer_Guide-CN.pdf)  
+[XR871_RF_Validation_Report_V1.0-EN.pdf](./doc/XR871/sdkdoc/XR871_RF_Validation_Report_V1.0-EN.pdf)  
+[\[打包下载\]](./doc/XR871/sdkdoc/xr871_FreeRTOS_sdkdoc.zip)
 # Tools
+Smartconfig Android APK: [Xconfig.apk](./tool/Xconfig.apk)  
+声波配网工具: [SoundAuthenticationTest.apk](./tool/SoundAuthenticationTest.apk)  
+efuse烧录工具及工具库: [oem_tool.7z](./tool/oem_tool.7z)  
+烧录工具及工具库: [phoenixMC_demo_release.zip](./tool/phoenixMC_demo_release.zip)  
 
+# 支持列表
+[SPI Nor Flash支持列表](./avl/Xradiotech_XR871_SPI_Nor_Flash_Support_List-20180429.pdf)  
+[外置音频Codec支持列表](./avl/Xradiotech_XR871_Audio_Codec_Support_List-20171113.pdf)  

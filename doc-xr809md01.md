@@ -8,7 +8,6 @@
 # XR809MD01<br>- 单WiFi 2.4GHz无线模块
 * [概述](#概述)
 * [管脚定义](#管脚定义)
-* [框图](#框图)
 * [资料下载](#资料下载)
 ---
 ## 概述
@@ -62,11 +61,12 @@ XR809MD01贴片式模组外观尺寸为18mm x 20mm x 0.8mm，集成板载天线�
 ## 资料下载
 * 模块规格书  
 [XR809MD01模块规格书(待定)](./doc/XR809/XR809MD01_Spec_V1.0.pdf)  
+[XR809MD01原理图&PCB](./doc/XR809/hdk/XR809MD-01_SCH&PCB.zip)  
+ 
 * 芯片资料  
 [XR809_Product_Brief_V1.0.pdf](./doc/XR809/XR809_Product_Brief_V1.0.pdf)  
 [XR809_Datasheet_V1.1.pdf](./doc/XR809/XR809_Datasheet_V1.1.pdf)  
 [XR809_PIN_Multiplexing.pdf](./doc/XR809/XR809_PIN_Multiplexing.pdf)  
-
 * 证书/报告  
 [XR809_阿里IoT技术认证证书.pdf](./doc/XR809/XR809_AliOS-Things.pdf)  
 [XR809_ROHS2.0_20181206.pdf](./doc/XR809/XR809_ROHS2.0_20181206.pdf)

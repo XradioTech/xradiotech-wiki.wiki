@@ -77,6 +77,7 @@ XR871GT是一个全集成单芯片2.4GHz WLAN 微处理器，其内部集成ARM 
 [XR871_Datasheet_V1.21.pdf](./doc/XR871/XR871_Datasheet_V1.21.pdf)  
 [XR871_User_Manual_V1.0.pdf](./doc/XR871/XR871_User_Manual_V1.0.pdf)  
 [XR871_PIN_Multiplexing.pdf](./doc/XR871/XR871_PIN_Multiplexing.pdf)  
+[XR871GT参考设计](./doc/XR871/hdk/XR871GT_Ref_Design.zip)  
 
 * 证书/报告  
 [XR871_阿里IoT技术认证证书](./doc/XR871/XR871_AliOS-Things.pdf)  

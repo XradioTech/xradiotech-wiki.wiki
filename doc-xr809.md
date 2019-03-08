@@ -70,6 +70,7 @@ XR809是一个全集成单芯片2.4GHz WLAN 微处理器，其内部集成ARM Co
 [XR809_Product_Brief_V1.0.pdf](./doc/XR809/XR809_Product_Brief_V1.0.pdf)  
 [XR809_Datasheet_V1.1.pdf](./doc/XR809/XR809_Datasheet_V1.1.pdf)  
 [XR809_PIN_Multiplexing.pdf](./doc/XR809/XR809_PIN_Multiplexing.pdf)  
+[XR809参考设计](./doc/XR809/hdk/XR809_Ref_Design.zip)  
 
 * 证书/报告  
 [XR809_阿里IoT技术认证证书.pdf](./doc/XR809/XR809_AliOS-Things.pdf)  

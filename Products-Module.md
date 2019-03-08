@@ -5,7 +5,7 @@
 [主页](./Home) | 产品 | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
-[芯片](./Products) | 模组 | [开发板](./Products-EVB) | [SDK](./Products-EVB) 
+[芯片](./Products) | 模组 | [开发板](./Products-EVB)
 
 ## 模组简介
 |模组|芯片组|简介|尺寸|RAM|ROM|开发板|
