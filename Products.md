@@ -6,7 +6,6 @@
 
 ---
 芯片 | [模组](./Products-Module) | [开发板](./Products-EVB)  
-[产品](./Products) > 芯片
 
 ## 芯片简介
 |&emsp;&emsp;&emsp;&emsp;&emsp;|**无线射频芯片**|
