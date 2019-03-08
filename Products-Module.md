@@ -10,5 +10,5 @@
 ## 模组简介
 |模组|芯片组|简介|尺寸|RAM|ROM|开发板|
 |:---:|:---:|:---|:---|:---|:---|:---|
-|<img src="./image/XR809MD01.jpg" width=71.2 height=80 /><br>XR809MD01|XR809|基于XR809的IoT WiFi模组<br>**[了解更多](./doc-xr809md01)**|18x20|384KB|16Mbit|-|
+|<img src="./image/XR809MD01.jpg" width=71.2 height=80 /><br>XR809MD01|XR809|基于XR809的IoT WiFi模组<br>[了解更多](./doc-xr809md01)|18x20|384KB|16Mbit|-|
 |&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;||||&emsp;&emsp;&emsp;&emsp;|

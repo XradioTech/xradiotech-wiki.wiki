@@ -15,7 +15,7 @@
 ## 概述
 XR809MD01模组是基于XR809芯片设计开发的物联网无线模组，它集成了ARM Cortex-M4F CPU内核，主频高达160MHz，集成384KB SRAM及16Mbit FLASH，其还集成TCP/IP网络协议栈，并带有UART, SPI, I2C, PWM, ADC, SDIO, IR等多种外设接口。XR809MD01可以广泛应用于电工，照明，小家电及智慧家居中的各种应用。
 
-> 注意：XR809更多特性请参考[XR809技术资料](./doc-xr809.md)
+> 注意：XR809更多特性请参考[XR809技术资料](./doc-xr809)
 
 XR809MD01贴片式模组外观尺寸为18mm x 20mm x 0.8mm，集成板载天线。
 ![](./image/XR809MD01-ZF.png)
