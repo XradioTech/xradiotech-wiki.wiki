@@ -36,8 +36,9 @@ XR809MD01贴片式模组外观尺寸为18mm x 20mm x 0.8mm，集成板载天线�
 ||操作系统|FreeRTOS、AliOS-Things、RT-Thread|
 
 ## 管脚定义
-![](./image/XR809MD01-SIZE.png)
-|**序号**&emsp;&emsp;|**管脚名**&emsp;&emsp;&emsp;&emsp;|**说明**&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|
+![](./image/XR809MD01-SIZE.png)  
+
+|**序号**&emsp;|**管脚名**&emsp;&emsp;&emsp;&emsp;|**说明**&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|
 |:---|:---|:---|
 |1|VCC|2.7-5.5V供电，建议外部电源输出电流最小500mA|
 |2|NC|-|
@@ -57,6 +58,7 @@ XR809MD01贴片式模组外观尺寸为18mm x 20mm x 0.8mm，集成板载天线�
 |16|IO3|PA14/ADC6/IRRX|
 |17|IO4|PA07/WAKEUPIO|
 |18|GND|接地|
+
 ## 资料下载
 * 模块规格书  
 [XR809MD01模块规格书(待定)](./doc/XR809/XR809MD01_Spec_V1.0.pdf)  
