@@ -5,6 +5,8 @@
 [主页](./Home) | [产品](./Products) | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
+[芯片](./Products) > XR809
+
 # XR809<br>- IEEE 802.11b/g/n 2.4G WLAN MCU<br>- 应用于IoT领域MCU的网络连接
 * [概述](#概述)
 * [亮点](#亮点)
