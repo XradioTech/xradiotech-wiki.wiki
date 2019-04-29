@@ -9,10 +9,10 @@
 
 -----
 ## 目录
-* [XR871 SDK Code Structure](#xr871-sdk-code-structure)
-* [XR871 SDK GCC Configuration](#xr871-sdk-gcc-configuration)
+* [SDK Code Structure](#sdk-code-structure)
+* [SDK GCC Configuration](#sdk-gcc-configuration)
 -----
-## XR871 SDK Code Structure
+## SDK Code Structure
 * bin - 用于启动和wlan功能的二进制文件
 * include - 头文件目录
 * lib - 预编译的库文件存放路径，或者make lib编译出的库文件存放路径
@@ -20,7 +20,7 @@
 * src - 存放一些基础模块的源代码
 * tools - 存放一些常用工具，如打包工具，刷机工具
 -----
-## XR871 SDK GCC Configuration
+## SDK GCC Configuration
 `gcc.mk`文件是gcc的配置文件，其中定义了工具链路径以及在XR871平台上编译和连接的参数，您需要在编译之前配置CC_DIR到你自己的gcc安装路径，否则在执行make的时候将会受到类似“arm-none-eabi-gcc: Command not found”的错误信息。
 ```
   1 #
