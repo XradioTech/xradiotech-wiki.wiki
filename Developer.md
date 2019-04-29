@@ -15,6 +15,7 @@
 * [编译一个新工程](./dev-build-new-project)
   
 # 应用开发指南
+* [打包配置工具image.cfg](./dev-image-layout-guide)
 * [WiFi开发指南](./dev-wifi-develop-guide)
 * [Audio录音/播放开发指南](./dev-wifi-develop-guide)
 
