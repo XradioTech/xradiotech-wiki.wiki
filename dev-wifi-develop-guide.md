@@ -5,7 +5,7 @@
 [主页](./Home) | [产品](./Products) | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
-[开发者](./Developer)  > 工具
+[开发者](./Developer)  > WiFi开发
 
 ---
 
