@@ -8,7 +8,7 @@
 [开发者](./Developer)  > 工具
 
 -----
-## Content
+## 目录
 * [PhoenixMC](#PhoenixMC)
 * [PhoenixMC_u](#PhoenixMC_u)
 * [efuse oem tool](#efuse-oem-tool)

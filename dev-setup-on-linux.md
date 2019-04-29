@@ -5,7 +5,7 @@
 [主页](./Home) | [产品](./Products) | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
-[开发者](./Developer)  > Windows开发环境搭建
+[开发者](./Developer)  > Linux开发环境搭建
 
 ### 1. 选择Linux开发平台
   * 推荐使用Ubuntu平台

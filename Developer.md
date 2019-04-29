@@ -11,7 +11,7 @@
 * [工具介绍](./dev-about-tools)
 
 # 创建编译工程
-* [创建一个新工程](./dev-create-a-new-project)
+* [创建一个新工程](./dev-create-new-project)
 * [编译一个新工程](./dev-build-a-new-project)
   
 # 应用开发指南
