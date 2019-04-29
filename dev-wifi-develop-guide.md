@@ -138,7 +138,7 @@ if (wlan_sta_enable()!= 0)
     >   WLAN_STA_FIELD_NUM,
     > } wlan_sta_field_t;
     > ```
-    the code example:
+    示例代码如下:
 
 ```
 wlan_sta_config_t config = {0};
@@ -150,7 +150,7 @@ if (wlan_sta_get_config(&config) != 0)
 printf("psk: %s\n", config.u.psk);
 ```
 * 扫描
-    * the information of AP in scan result
+    * 扫描出的AP节点结构信息如下
     > ```  
     > typedef struct wlan_sta_ap {
     >   wlan_ssid_t	ssid;
@@ -167,7 +167,7 @@ printf("psk: %s\n", config.u.psk);
     >   int		wpa2_key_mgmt;
     > } wlan_sta_ap_t;
     > ```
-    * do scan once
+    * 执行一次扫描
 
 ```
 wlan_sta_scan_once();
@@ -199,7 +199,7 @@ wlan_sta_connect();
     >   WLAN_STA_STATE_CONNECTED = 1,
     > } wlan_sta_states_t;
     >```
-    the example code:
+    示例代码如下:
 
 ```
 wlan_sta_states_t state;
@@ -286,7 +286,7 @@ free(stas.sta);
 
 int sc_assistant_monitor_register_rx_cb(struct netif *nif, wlan_monitor_rx_cb cb);
 ```
-the callback prototype as follows:
+callback接口原型定义如下:
 
 ```
 void monitor_data_callback(uint8_t *data, uint32_t len, void *info);
@@ -309,7 +309,7 @@ int sc_assistant_monitor_register_sw_ch_cb(struct netif *nif,
 net_sys_init();                  // prepare the lwip
 net_sys_start(WLAN_MODE_MONITOR); // start the wlan system
 ```
-or calling net_mode_switch() when the wlan subsystem already works
+wlan子系统已经就位的情况下可调用net_mode_switch()来切换到monitor模式
 
 ```
 net_switch_mode(WLAN_MODE_MONITOR);
@@ -319,7 +319,7 @@ net_switch_mode(WLAN_MODE_MONITOR);
 * SmartConfig demo工程参考<u>**project/example/smartconfig**</u>
 
 ## Listen for WLAN Events
-参考一下demo
+参考以下demo
 ```
 #include "common/framework/sys_ctrl/sys_ctrl.h"
 #include "common/framework/net_ctrl.h"
