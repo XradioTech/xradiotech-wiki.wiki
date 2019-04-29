@@ -12,7 +12,7 @@
 
 # 创建编译工程
 * [创建一个新工程](./dev-create-new-project)
-* [编译一个新工程](./dev-build-a-new-project)
+* [编译一个新工程](./dev-build-new-project)
   
 # 应用开发指南
 * [WiFi开发指南](./dev-wifi-develop-guide)
