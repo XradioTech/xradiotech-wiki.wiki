@@ -18,17 +18,17 @@
 # 应用开发指南
 * [打包配置工具image.cfg](./dev-image-layout-guide)
 * [XIP使用指南](./dev-xip-guide)
-* [WiFi开发指南](./dev-wifi-develop-guide)
+* [FOTA开发指南](./dev-about-fota)
+* [控制台命令开发指南](./dev-about-cli-cmd)
+* [控制台命令集](./dev-about-cli-cmd-set)
 * [音乐播控组件CedarX](./dev-about-cedarx)
 * [音乐播控组件CedarX解码配置](./dev-about-cedarx-decoder-config)
 * [音乐播控组件CedarX编码配置](./dev-about-cedarx-encoder-config)
-* [FOTA开发指南](./dev-about-fota)
+* [WiFi开发指南](./dev-wifi-develop-guide)
 
 # 驱动开发指南
 
 # 工程示例
 
-
 # 交流反馈
-* [常见问题解答](./dev-faq)
 * [提交问题](https://github.com/XradioTech/xradiotech-wiki/issues/new)
