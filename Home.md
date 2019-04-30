@@ -38,3 +38,17 @@
         <a href="https://j.map.baidu.com/90vTO" target="_parent"><img src="./image/LIANHEDASHA.png"></a>
     </body>
 </html>
+
+# 更多
+wiki主页：https://github.com/XradioTech/xradiotech-wiki/wiki  
+芯片介绍：https://github.com/XradioTech/xradiotech-wiki/wiki/Products  
+模组介绍：https://github.com/XradioTech/xradiotech-wiki/wiki/Products-Module  
+开发板介绍：https://github.com/XradioTech/xradiotech-wiki/wiki/Products-EVB  
+资料下载：https://github.com/XradioTech/xradiotech-wiki/wiki/Download  
+开发指南：https://github.com/XradioTech/xradiotech-wiki/wiki/Developer  
+购买样品：https://github.com/XradioTech/xradiotech-wiki/wiki/Store  
+
+# SDK仓库
+https://github.com/XradioTech/XR871SDK.git  
+https://github.com/XradioTech/XR809SDK.git  
+https://github.com/XradioTech/AliOS-Things.git  
