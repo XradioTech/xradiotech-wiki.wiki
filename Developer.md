@@ -2,7 +2,7 @@
 
  中文 | EN
 
-[主页](./Home) | [产品](./Products) | [下载](./Download) | 开发者 | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
+[主页](./Home) | [产品](./Products) | [下载](./Download) | 开发指南 | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
 # 开发环境搭建

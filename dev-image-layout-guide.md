@@ -2,21 +2,19 @@
 
  中文 | EN
 
-[主页](./Home) | [产品](./Products) | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
+[主页](./Home) | [产品](./Products) | [下载](./Download) | [开发指南](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
-[开发者](./Developer)  > image.cfg
+[开发指南](./Developer)  > image.cfg
 
 -----
 ## 目录
-- [目录](#%E7%9B%AE%E5%BD%95)
-- [- XR871 Image Reference Documents](#xr871-image-reference-documents)
-- [XR871 Image Layout V1.0](#xr871-image-layout-v10)
-- [XR871 Image Layout V2.0](#xr871-image-layout-v20)
-- [XR871 Image Layout Elements](#xr871-image-layout-elements)
-- [XR871 Image Configuration File](#xr871-image-configuration-file)
-- [XR871 Image Relationship](#xr871-image-relationship)
-- [XR871 Image Reference Documents](#xr871-image-reference-documents)
+  - [XR871 Image Layout V1.0](#xr871-image-layout-v10)
+  - [XR871 Image Layout V2.0](#xr871-image-layout-v20)
+  - [XR871 Image Layout Elements](#xr871-image-layout-elements)
+  - [XR871 Image Configuration File](#xr871-image-configuration-file)
+  - [XR871 Image Relationship](#xr871-image-relationship)
+  - [XR871 Image Reference Documents](#xr871-image-reference-documents)
 -----
 ## XR871 Image Layout V1.0
 ![image_layout_v1.0](./image/image-layout-v1.0.png)

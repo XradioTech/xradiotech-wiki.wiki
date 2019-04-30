@@ -2,10 +2,10 @@
 
  中文 | EN
 
-[主页](./Home) | [产品](./Products) | [下载](./Download) | [开发者](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
+[主页](./Home) | [产品](./Products) | [下载](./Download) | [开发指南](./Developer) | [FAQ](./FAQ) | [联系我们](./Home#联系我们)
 
 ---
-[开发者](./Developer)  > 工具
+[开发指南](./Developer)  > 工具
 
 -----
 ## 目录
