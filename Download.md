@@ -23,6 +23,11 @@
 [XR809_阿里IoT技术认证证书.pdf](./doc/XR809/XR809_AliOS-Things.pdf)  
 [XR809_ROHS2.0_20181206.pdf](./doc/XR809/XR809_ROHS2.0_20181206.pdf)
 
+* 参考设计  
+原理图：[XR809_Ref_Design](./doc/XR809/hdk/XR809_Ref_Design.zip)    
+模块PCB：[XR809MD-01_SCH&PCB](./doc/XR809/hdk/XR809MD-01_SCH&PCB.zip)  
+设计参考：请参考XR871的checklist及layout指南
+
 * SDK  
 **官方SDK:** [https://github.com/XradioTech/XR809SDK](https://github.com/XradioTech/XR809SDK)  
 **AliOS-Things:** [https://github.com/alibaba/AliOS-Things](https://github.com/alibaba/AliOS-Things)
@@ -39,7 +44,10 @@
 [XR871GT-ROHS2.0-EN-20180523.pdf](./doc/XR871/XR871GT-ROHS2.0-EN-20180523.pdf)  
 [XR871GT-ROHS2.0-CN-20180523.pdf](./doc/XR871/XR871GT-ROHS2.0-CN-20180523.pdf) 
 
-* 参考设计
+* 参考设计  
+XR871ET原理图&PCB&设计指南：[XR871ET_Ref_Design](./doc/XR871/hdk/XR871ET_Ref_Design.zip)  
+XR871ET原理图&PCB&设计指南：[XR871GT_Ref_Design](./doc/XR871/hdk/XR871GT_Ref_Design.zip)  
+XR871GT开发板原理图&PCB：[XR871GT_Demo_Board](./doc/XR871/hdk/XR871GT_Demo_Board.zip)  
   
 * SDK  
 **官方SDK:** [https://github.com/XradioTech/XR871SDK](https://github.com/XradioTech/XR871SDK)  
@@ -55,7 +63,11 @@
 
 # XR829
 * 芯片资料  
-[XR829_Product_Brief.pdf](./doc/XR829/XR829_Product_Brief.pdf)   
+[XR829_Product_Brief.pdf](./doc/XR829/XR829_Product_Brief.pdf)  
+[XR829_Datasheet_V1.1-EN.pdf](./doc/XR829/XR829_Datasheet_V1.1-EN.pdf)   
+
+* 参考设计  
+[XR829_Ref_Design](./doc/XR829/XR829_Ref_Design.zip) 
 
 * 证书/报告  
 [XR829 WiFi联盟证书](./doc/XR829/XR829_Certificate_WFA76414.pdf)  
