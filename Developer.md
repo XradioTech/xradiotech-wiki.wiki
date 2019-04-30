@@ -17,10 +17,12 @@
   
 # 应用开发指南
 * [打包配置工具image.cfg](./dev-image-layout-guide)
+* [XIP使用指南](./dev-xip-guide)
 * [WiFi开发指南](./dev-wifi-develop-guide)
 * [音乐播控组件CedarX](./dev-about-cedarx)
 * [音乐播控组件CedarX解码配置](./dev-about-cedarx-decoder-config)
 * [音乐播控组件CedarX编码配置](./dev-about-cedarx-encoder-config)
+* [FOTA开发指南](./dev-about-fota)
 
 # 驱动开发指南
 
