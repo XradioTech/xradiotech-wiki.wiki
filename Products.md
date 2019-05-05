@@ -16,7 +16,7 @@
 |||
 ||<br>**无线MCU**|
 |![](./image/XR809.png)|XR809是一颗高集成度单芯片WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，因而能够方便的通过UART/SPI接口与其他微控制器实现网络连接功能<br>**典型应用**: 串口WiFi模组<br>[了解更多](./doc-xr809)|
-|![](./image/XR871GT.png)|XR819GT是一颗高集成度低功耗WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，得益于其低功耗特性，XR871GT能够被应用于**低功耗网络连接应用**<br>**典型应用**: 电池低功耗IPC<br>[了解更多](./doc-xr871GT)|
+|![](./image/XR871GT.png)|XR871GT是一颗高集成度低功耗WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，得益于其低功耗特性，XR871GT能够被应用于**低功耗网络连接应用**<br>**典型应用**: 电池低功耗IPC<br>[了解更多](./doc-xr871GT)|
 |![](./image/XR871ET.png)|XR871ET是一颗高集成度低功耗WiFi MCU，集成Cortex-M4F内核，802.11b/g/n无线子系统以及电源管理系统，并集成TCP/IP协议栈和WiFi协议栈，接口丰富，具有如UART/SPI/I2C/PWM/ADC/SDIO等基础接口，还具有如PCM/CSI/DMIC等音频图像接口，使其广泛应用于**智能语音识别，音乐播放，语音播报**等领域<br>**典型应用**: 智能语音机器人，音乐播放器<br>[了解更多](./doc-xr871ET)|
 |||
 ||<br>**应用MCU**|
