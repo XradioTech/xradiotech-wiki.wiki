@@ -104,5 +104,5 @@ efuse烧录工具及工具库: [oem_tool.7z](./tool/oem_tool.7z)
 烧录工具及工具库: [phoenixMC_demo_release.zip](./tool/phoenixMC_demo_release.zip)  
 
 # 支持列表
-[SPI Nor Flash支持列表](./avl/Xradiotech_XR871_SPI_Nor_Flash_Support_List-20180429.pdf)  
+[SPI Nor Flash支持列表](./avl/Xradiotech_XR871_SPI_Nor_Flash_Support_List-20180513.pdf)  
 [外置音频Codec支持列表](./avl/Xradiotech_XR871_Audio_Codec_Support_List-20171113.pdf)  
