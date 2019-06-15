@@ -12,3 +12,5 @@
 |:---:|:---:|:---|:---|:---|:---|:---|
 |<img src="./image/XR809MD01.jpg" width=71.2 height=80 /><br>XR809MD01|XR809|基于XR809的IoT WiFi模组<br>[了解更多](./doc-xr809md01)|18x20|384KB|16Mbit|-|
 |&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;||||&emsp;&emsp;&emsp;&emsp;|
+|<img src="./image/XR871MT01-top.jpg" width=71.2 height=105 /><br>XR871MT01|XR871|基于XR871的IoT WiFi模组<br>[了解更多](./doc-xr871mt01)|18x20|448KB|-|-|
+|&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;||||&emsp;&emsp;&emsp;&emsp;|

@@ -39,26 +39,26 @@ XR809MD01贴片式模组外观尺寸为18mm x 20mm x 0.8mm，集成板载天线�
 ## 管脚定义
 ![](./image/XR809MD01-SIZE.png)  
 
-|**序号**&emsp;|**管脚名**&emsp;&emsp;&emsp;&emsp;|**说明**&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|
-|:---|:---|:---|
-|1|VCC|2.7-5.5V供电，建议外部电源输出电流最小500mA|
-|2|NC|-|
-|3|SCK|PA21/SCK/PWM2|
-|4|MISO|PA19/MOSI/PWM0|
-|5|MOSI|PA20/MISO/PWM1|
-|6|CS|PA22/CS/PWM3|
-|7|UART1-TX|PA17/UART1-TX/I2C_SCL|
-|8|IO1|PB03/STRAPIO|
-|9|GND|接地|
-|10|IO2|PA16/UART1-RTS/IRTX/IRRX|
-|11|UART0-RX|PB01/UART0-RX, 调试串口|
-|12|UART0-TX|PB00/UART0-TX, 调试串口|
-|13|GND|接地|
-|14|UART1-RX|PA18/UART1-RX/I2C_SDA|
-|15|RST|复位信号，低有效|
-|16|IO3|PA14/ADC6/IRRX|
-|17|IO4|PA07/WAKEUPIO|
-|18|GND|接地|
+|**序号**|**管脚名**|**GPIO**|**说明**&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|
+|:---|:---|:---|:---|
+|1|VCC|-|2.7-5.5V供电，建议外部电源输出电流最小500mA|
+|2|NC|-|-|
+|3|SCK|PA21|SPI-SCK/PWM2|
+|4|MISO|PA19|SPI-MOSI/PWM0|
+|5|MOSI|PA20|SPI-MISO/PWM1|
+|6|CS|PA22|SPI-CS/PWM3|
+|7|UART1-TX|PA17|UART1-TX/I2C_SCL|
+|8|IO1|PB03|STRAPIO|
+|9|GND|-|接地|
+|10|IO2|PA16|UART1-RTS/IRTX/IRRX|
+|11|UART0-RX|PB01|UART0-RX, 调试串口|
+|12|UART0-TX|PB00|UART0-TX, 调试串口|
+|13|GND|-|接地|
+|14|UART1-RX|PA18|UART1-RX/I2C_SDA|
+|15|RST|-|复位信号，低有效|
+|16|IO3|PA14|ADC6/IRRX|
+|17|IO4|PA07|WAKEUPIO|
+|18|GND|-|接地|
 
 ## 资料下载
 * 模块规格书  
