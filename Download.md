@@ -9,9 +9,22 @@
 * 无线连接  
   [XR819下载](#XR819)&emsp;&emsp;[XR829下载](#XR829)
 * 无线MCU  
-  [XR809下载](#XR809)&emsp;&emsp;[XR871下载](#XR871)
+  [XR809下载](#XR809)&emsp;&emsp;[XR871下载](#XR871)<br>
+  [XR808下载](#XR808)&emsp;&emsp;[XR872下载](#XR872)
 * 其他  
   [工具下载](#Tools)&emsp;&emsp;&emsp;[开发指南](#开发指南)&emsp;&emsp;&emsp;[支持列表](#支持列表)
+
+# XR808
+* 芯片资料  
+[XR808_Product_Brief.pdf](./doc/XR808/XR808_Product_Brief.pdf)  
+[XR808_Datasheet_V0.1.pdf](./doc/XR808/XR808_Datasheet_V0.1.pdf)  
+[XR808_PIN_Multiplexing_V1.0.pdf](./doc/XR808/XR808_PIN_Multiplexing_V1_0_20190726.pdf)  
+
+# XR872
+* 芯片资料  
+[XR872_Product_Brief.pdf](./doc/XR872/XR872_Product_Brief.pdf)  
+[XR872_Datasheet_V0.1.pdf](./doc/XR872/XR872_Datasheet_V0.1.pdf)  
+[XR872_PIN_Multiplexing_V1.0.pdf](./doc/XR872/XR872_PIN_Multiplexing_V1_0_20190726.pdf)  
 
 # XR809
 * 芯片资料  
